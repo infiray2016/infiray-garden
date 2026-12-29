@@ -46,6 +46,7 @@ Claude (Anthropic Claude Code CLI) 작업하면서 쌓이는 지식·결정·질
 - [[90_AI/프로젝트/pickzzk/README\|pickzzk]] — 치지직 스트리머 대회 시청자 트래커
 - [[90_AI/프로젝트/dbdzzk/README\|dbdzzk]] — 데바데 내전 진행 도구 (2026-08-19 중단) · [[90_AI/프로젝트/dbdzzk/리서치/README\|경쟁 사이트 리서치]] · [[90_AI/프로젝트/dbdzzk/데바데-내전-생태계.excalidraw\|생태계 캔버스]]
 - [[90_AI/프로젝트/momo-english-academy/README\|momo-english-academy]] — 모모 잉글리시 아카데미 · 초4부터 혼자 하는 영어 학습 웹 앱(설계 단계) · 원자료/위키(제품 · 방법론 · 매뉴얼 · 소개 · 공통)/일지/그림 구조(LLM Wiki 방식, 다른 프로젝트와 다름) · [[90_AI/프로젝트/momo-english-academy/index\|목차]] · [[90_AI/프로젝트/momo-english-academy/위키/문서-관계\|문서 관계]]
+- [[90_AI/프로젝트/monstercup/README\|monstercup]] — 괴물컵 모의 경매 · 팀장 6명 포인트 경매를 멀티로 해 보는 웹 사이트(설계 단계) · LLM Wiki 방식, 규칙은 [[90_AI/지식저장소/README\|지식저장소]]
 
 ## 워크플로 예시
 
